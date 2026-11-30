@@ -1,59 +1,132 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# GEOMATOP — Corporate Website & Content Management System
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**A complete corporate website designed and developed for Geomatop, a geospatial engineering company based in the Comoros.**
 
-## About Laravel
+🌐 **Live Website:** https://geomatop.com
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## About the Project
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Geomatop is a web platform developed to establish and strengthen the company's online presence, showcase its expertise, and facilitate communication with potential clients and partners.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+The company operates in the field of geospatial engineering, including cartography, topography, Geographic Information Systems (GIS), and spatial analysis.
 
-## Learning Laravel
+The platform combines a public-facing corporate website with a custom administration system (CMS), allowing authorized administrators to manage website content independently.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+**This project was entirely designed, developed, and deployed by me.**
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Project Objectives
 
-## Laravel Sponsors
+- Build a professional online presence for a geospatial engineering company.
+- Present the company's services, expertise, and completed projects.
+- Provide a dynamic platform for publishing articles and company news.
+- Facilitate communication between the company and potential clients.
+- Develop an administration interface for managing website content without directly modifying source code.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## Main Features
 
-### Premium Partners
+### 1. Public Website
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+- Dynamic homepage presenting the company and its expertise.
+- Services catalog with individual service detail pages.
+- Portfolio of projects and professional achievements.
+- News and articles section with pagination.
+- Individual article pages.
+- Contact form for customer inquiries.
+- Newsletter subscription system.
+- Responsive interface for different screen sizes.
+- XML sitemap for search engine indexing.
 
-## Contributing
+### 2. Administration Dashboard
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+A custom administration panel was developed to simplify website management.
 
-## Code of Conduct
+**Content Management**
+- Create, edit, publish, and delete services.
+- Manage projects and company achievements.
+- Publish and manage articles.
+- Manage customer testimonials.
+- Dynamically edit website page content.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+**Media Management**
+- Centralized media library.
+- Upload and organize images.
+- Associate media with services, projects, articles, and page sections.
+- Manage primary images and alternative text.
 
-## Security Vulnerabilities
+**Communication Management**
+- View and manage contact messages.
+- Track unread messages.
+- Manage newsletter subscribers.
+- Export newsletter subscriber data.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+**Administration**
+- Authentication-protected administration routes.
+- Dashboard with content statistics.
+- User profile management.
 
-## License
+## Technical Architecture
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+The application follows Laravel's MVC architecture, with a clear separation between models, controllers, views, and business logic.
+
+The content management system uses a dynamic page-content model, allowing administrators to update different sections of the website without changing Blade templates.
+
+The media system uses polymorphic Eloquent relationships to associate uploaded files with different content types, avoiding unnecessary duplication of media-management logic.
+
+### Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| PHP 8.2 | Backend development |
+| Laravel 12 | Web application framework |
+| Livewire 4 | Interactive components |
+| Blade | Server-side templating |
+| Tailwind CSS | Interface styling |
+| JavaScript | Frontend interactions |
+| Alpine.js | Lightweight frontend reactivity |
+| MySQL / MariaDB | Relational database |
+| Eloquent ORM | Database management |
+| Vite | Frontend asset compilation |
+
+## Deployment
+
+The website is deployed and publicly accessible through **Hostinger**.
+
+Production deployment involved:
+- Server configuration.
+- Environment configuration.
+- Database configuration.
+- Laravel application deployment.
+- Frontend asset compilation.
+- Production storage and permissions configuration.
+
+**Production URL:** https://geomatop.com
+
+## My Responsibilities
+
+I independently handled the development of this project, including:
+
+- Application structure and technical design.
+- Backend development with Laravel.
+- Frontend integration and responsive interfaces.
+- Database design and management.
+- Development of the custom administration dashboard.
+- Dynamic content and media management.
+- Contact and newsletter functionality.
+- Production deployment on Hostinger.
+
+## Project Status
+
+**Completed and deployed.**
+
+The website is online and accessible.
+
+## Developer
+
+**Awabou Madi**
+
+- GitHub: https://github.com/13awab42
+- Website: https://geomatop.com
+
+---
+
+*This project demonstrates practical experience in full-stack web development, database design, content management systems, and production deployment.*
